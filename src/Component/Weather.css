@@ -1,0 +1,117 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Center container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+  background: linear-gradient(120deg, #e0eafc, #cfdef3);
+}
+
+/* Main card */
+.main {
+  border-radius: 20px;
+  width: 100%;
+  max-width: 420px;
+  min-height: 520px;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, rgb(50, 98, 242), rgb(154, 154, 129), rgb(189, 189, 208));
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  color: #fff;
+}
+
+/* Search section */
+.pre-main {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.2rem;
+}
+
+.input {
+  flex: 1;
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.search-logo {
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+.search-logo:hover {
+  transform: scale(1.1);
+}
+
+/* Weather icons */
+.cloud-sun {
+  height: 140px;
+}
+
+.cloudSun-main {
+  display: flex;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+/* Weather details */
+.heading1 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.p1 {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+/* Humidity & Wind row */
+.show-weather {
+  display: flex;
+  justify-content: space-around;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.humidity1, .wind1 {
+  text-align: center;
+}
+
+.humidity-image {
+  height: 60px;
+}
+.wind-image {
+  height: 60px;
+}
+
+/* Responsive design */
+@media (max-width: 500px) {
+  .main {
+    max-width: 95%;
+    padding: 1rem;
+  }
+  .cloud-sun {
+    height: 110px;
+  }
+  .heading1 {
+    font-size: 1.6rem;
+  }
+  .show-weather {
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 1rem;
+  }
+}
